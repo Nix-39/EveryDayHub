@@ -2,6 +2,54 @@
 
 A daily family hub with schedules, notes and meals - C# group project
 
+## Kom igång
+
+## Skärmbilder
+
+### Dagens översikt – Startsidan
+
+![Startsidan](screenshots/startsida.png)
+
+### Kylskåpet – Bäst före-koll
+
+![Bäst före-koll](screenshots/expiration-warnings.png)
+
+### Kylskåpet – Vad kan vi laga?
+
+![Receptförslag](screenshots/recipe-suggestions.png)
+
+### Lappar – Visa sparade meddelanden
+
+![Lappar](screenshots/notes.png)
+
+
+### Förutsättningar
+
+- .NET 10 SDK installerat på datorn.
+- Git installerat på datorn.
+
+### Starta programmet
+
+1. Klona projektet:
+
+   ```bash
+   git clone https://github.com/Nix-39/EveryDayHub.git
+   ```
+
+2. Navigera till projektmappen:
+
+   ```bash
+   cd EveryDayHub/EveryDayHub
+   ```
+
+3. Starta programmet:
+
+   ```bash
+   dotnet run
+   ```
+
+Programmet startar i terminalen. Använd piltangenterna för att navigera i menyerna och Enter för att bekräfta ditt val.
+
 ## Funktioner
 
 ### Dagens översikt – Startsidan
