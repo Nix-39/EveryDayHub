@@ -138,6 +138,11 @@ public static class FridgeMenu
 			AnsiConsole.MarkupLine(
 				"[green]Matvaran har uppdaterats![/]"
 			);
+
+			if (!Logger.Log("Update", $"Food item updated: {selectedItem.Name}"))
+			{
+				AnsiConsole.MarkupLine("[yellow]Kunde inte spara loggen.[/]");
+			}
 		}
 		else
 		{
@@ -190,6 +195,11 @@ public static class FridgeMenu
 				AnsiConsole.MarkupLine(
 					"[green]Matvaran har tagits bort![/]"
 				);
+
+				if (!Logger.Log("Delete", $"Food item deleted: {selectedItem.Name}"))
+				{
+					AnsiConsole.MarkupLine("[yellow]Kunde inte spara loggen.[/]");
+				}
 			}
 			else
 			{
@@ -420,6 +430,11 @@ public static class FridgeMenu
 		if (_foodStore.SaveToJson())
 		{
 			AnsiConsole.MarkupLine("[green]Matvaran har sparats![/]");
+
+			if (!Logger.Log("Create", $"Food item added: {name}"))
+			{
+				AnsiConsole.MarkupLine("[yellow]Kunde inte spara loggen.[/]");
+			}
 		}
 		else
 		{
